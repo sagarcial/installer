@@ -1,0 +1,251 @@
+'use strict';
+const _0x2bc61e = _0x20a2;
+(function (_0x15bfee, _0x1457df) {
+    const _0x5b02b8 = _0x20a2, _0x8fb0c = _0x15bfee();
+    while (!![]) {
+        try {
+            const _0x12c3a0 = -parseInt(_0x5b02b8(0xe5)) / (-0x14d + 0xbd9 + 0xa8b * -0x1) * (-parseInt(_0x5b02b8(0x105)) / (0xa8b + 0x124e * 0x2 + -0x1b * 0x1bf)) + -parseInt(_0x5b02b8(0x11d)) / (-0x2231 * -0x1 + -0x2ec + -0x1f42 * 0x1) * (-parseInt(_0x5b02b8(0x11e)) / (-0x1f5 * 0xb + -0x8 * -0x3bd + -0x85d)) + -parseInt(_0x5b02b8(0xd7)) / (-0x2521 + 0x10c8 + 0x145e) + parseInt(_0x5b02b8(0x10a)) / (0x11d0 + 0x65 * -0x7 + -0x1 * 0xf07) + parseInt(_0x5b02b8(0xf2)) / (-0x146e + 0x1e45 + -0x9d0) + parseInt(_0x5b02b8(0xd6)) / (0x4f9 + -0x1 * 0x1e01 + 0x4 * 0x644) + -parseInt(_0x5b02b8(0x104)) / (-0x8c2 + -0xe12 + -0x79f * -0x3);
+            if (_0x12c3a0 === _0x1457df)
+                break;
+            else
+                _0x8fb0c['push'](_0x8fb0c['shift']());
+        } catch (_0x466e68) {
+            _0x8fb0c['push'](_0x8fb0c['shift']());
+        }
+    }
+}(_0x1ae0, 0x3819 + -0x1c5 * 0xb4a + 0x20e6e2));
+function _0x20a2(_0x33f5f0, _0x369909) {
+    const _0x4cecc9 = _0x1ae0();
+    return _0x20a2 = function (_0x2c968b, _0x362065) {
+        _0x2c968b = _0x2c968b - (0x1b36 + 0x1e8b + -0x38f0 * 0x1);
+        let _0x1c189a = _0x4cecc9[_0x2c968b];
+        return _0x1c189a;
+    }, _0x20a2(_0x33f5f0, _0x369909);
+}
+var __awaiter = this && this[_0x2bc61e(0xd5)] || function (_0x4f2a9d, _0xa54c14, _0x50821d, _0x3d655e) {
+        const _0x1b6a48 = _0x2bc61e, _0x43b43c = {
+                'tkbxR': function (_0xa1faa6, _0x59721d) {
+                    return _0xa1faa6(_0x59721d);
+                },
+                'tqdiA': function (_0x5d3fb4, _0x22d31a) {
+                    return _0x5d3fb4 instanceof _0x22d31a;
+                },
+                'OVEFW': function (_0xae9bcc, _0x45b003) {
+                    return _0xae9bcc(_0x45b003);
+                },
+                'abEuK': function (_0x138e45, _0x51ee4d) {
+                    return _0x138e45(_0x51ee4d);
+                },
+                'rHKdb': function (_0x1c8887, _0x52961f) {
+                    return _0x1c8887(_0x52961f);
+                },
+                'DQCjW': _0x1b6a48(0x113),
+                'FpgJv': function (_0xbf7997, _0x510c26) {
+                    return _0xbf7997(_0x510c26);
+                },
+                'tROOi': function (_0x2499f5, _0x3ee9ca) {
+                    return _0x2499f5(_0x3ee9ca);
+                },
+                'xseij': function (_0x5423e9, _0x2f3e8b) {
+                    return _0x5423e9(_0x2f3e8b);
+                }
+            };
+        function _0x3ff833(_0x537a9f) {
+            const _0x1fd939 = _0x1b6a48, _0x51dc4c = {
+                    'VSLbM': function (_0x370e3b, _0x51d5eb) {
+                        const _0x2ad478 = _0x20a2;
+                        return _0x43b43c[_0x2ad478(0x144)](_0x370e3b, _0x51d5eb);
+                    }
+                };
+            return _0x43b43c[_0x1fd939(0xe1)](_0x537a9f, _0x50821d) ? _0x537a9f : new _0x50821d(function (_0x4ec911) {
+                const _0x47e940 = _0x1fd939;
+                _0x51dc4c[_0x47e940(0xf1)](_0x4ec911, _0x537a9f);
+            });
+        }
+        return new (_0x50821d || (_0x50821d = Promise))(function (_0xe224d0, _0x4fe505) {
+            const _0x1c6d94 = _0x1b6a48;
+            function _0x13056c(_0x400d5d) {
+                const _0x337582 = _0x20a2;
+                try {
+                    _0x43b43c[_0x337582(0x142)](_0x50df75, _0x3d655e[_0x337582(0x101)](_0x400d5d));
+                } catch (_0x371461) {
+                    _0x43b43c[_0x337582(0xe7)](_0x4fe505, _0x371461);
+                }
+            }
+            function _0x4b02d1(_0x63d41a) {
+                const _0x3fb339 = _0x20a2;
+                try {
+                    _0x43b43c[_0x3fb339(0xda)](_0x50df75, _0x3d655e[_0x43b43c[_0x3fb339(0x12e)]](_0x63d41a));
+                } catch (_0x4f95c9) {
+                    _0x43b43c[_0x3fb339(0x142)](_0x4fe505, _0x4f95c9);
+                }
+            }
+            function _0x50df75(_0x36cc55) {
+                const _0x42f306 = _0x20a2;
+                _0x36cc55[_0x42f306(0x13a)] ? _0x43b43c[_0x42f306(0x13d)](_0xe224d0, _0x36cc55[_0x42f306(0x133)]) : _0x43b43c[_0x42f306(0x14c)](_0x3ff833, _0x36cc55[_0x42f306(0x133)])[_0x42f306(0xe0)](_0x13056c, _0x4b02d1);
+            }
+            _0x43b43c[_0x1c6d94(0xe9)](_0x50df75, (_0x3d655e = _0x3d655e[_0x1c6d94(0xd3)](_0x4f2a9d, _0xa54c14 || []))[_0x1c6d94(0x101)]());
+        });
+    }, __importDefault = this && this[_0x2bc61e(0xee) + _0x2bc61e(0x10f)] || function (_0x131444) {
+        const _0x27aae2 = _0x2bc61e;
+        return _0x131444 && _0x131444[_0x27aae2(0xec)] ? _0x131444 : { 'default': _0x131444 };
+    };
+const _0x3fa235 = {};
+_0x3fa235[_0x2bc61e(0x133)] = !![], Object[_0x2bc61e(0x106) + _0x2bc61e(0x10d)](exports, _0x2bc61e(0xec), _0x3fa235);
+const sequelize_1 = require(_0x2bc61e(0x12b)), indexZPRO_1 = __importDefault(require(_0x2bc61e(0xea) + _0x2bc61e(0x14f) + _0x2bc61e(0x12a))), query = _0x2bc61e(0x131) + _0x2bc61e(0xe6) + _0x2bc61e(0xfc) + _0x2bc61e(0xf8) + _0x2bc61e(0x11b) + _0x2bc61e(0xd9) + _0x2bc61e(0x127) + _0x2bc61e(0x121) + _0x2bc61e(0x117) + _0x2bc61e(0x143) + _0x2bc61e(0x124) + _0x2bc61e(0xf9) + _0x2bc61e(0xf0) + _0x2bc61e(0x13e) + _0x2bc61e(0xdd) + _0x2bc61e(0x108) + _0x2bc61e(0x13b) + _0x2bc61e(0xd1) + _0x2bc61e(0x146) + _0x2bc61e(0x118) + _0x2bc61e(0xdf) + _0x2bc61e(0x122) + _0x2bc61e(0x13c) + _0x2bc61e(0xd4) + _0x2bc61e(0x129) + _0x2bc61e(0xd8) + _0x2bc61e(0x139) + _0x2bc61e(0x128) + _0x2bc61e(0x126) + _0x2bc61e(0x10c) + _0x2bc61e(0x14e) + _0x2bc61e(0x14b) + _0x2bc61e(0x10b) + _0x2bc61e(0xf6) + _0x2bc61e(0x12c) + _0x2bc61e(0x137) + _0x2bc61e(0xe2) + _0x2bc61e(0xef) + _0x2bc61e(0xf6) + _0x2bc61e(0x12c) + _0x2bc61e(0xfa) + _0x2bc61e(0xe8) + _0x2bc61e(0xe3) + _0x2bc61e(0xf3) + _0x2bc61e(0xdb) + _0x2bc61e(0x109) + _0x2bc61e(0xf5) + _0x2bc61e(0x115) + _0x2bc61e(0x114) + _0x2bc61e(0xdc) + _0x2bc61e(0x11c) + _0x2bc61e(0x119) + _0x2bc61e(0x148) + _0x2bc61e(0x107) + _0x2bc61e(0x12d) + _0x2bc61e(0xeb), queryAdmin = _0x2bc61e(0x131) + _0x2bc61e(0xe6) + _0x2bc61e(0xfc) + _0x2bc61e(0xf8) + _0x2bc61e(0x11b) + _0x2bc61e(0xd9) + _0x2bc61e(0x127) + _0x2bc61e(0x121) + _0x2bc61e(0x117) + _0x2bc61e(0x143) + _0x2bc61e(0x124) + _0x2bc61e(0xf9) + _0x2bc61e(0xf0) + _0x2bc61e(0x13e) + _0x2bc61e(0xdd) + _0x2bc61e(0x108) + _0x2bc61e(0x13b) + _0x2bc61e(0xd1) + _0x2bc61e(0x146) + _0x2bc61e(0x118) + _0x2bc61e(0xdf) + _0x2bc61e(0x122) + _0x2bc61e(0x13c) + _0x2bc61e(0xd4) + _0x2bc61e(0x129) + _0x2bc61e(0xd8) + _0x2bc61e(0x139) + _0x2bc61e(0x128) + _0x2bc61e(0x126) + _0x2bc61e(0x10c) + _0x2bc61e(0x110) + _0x2bc61e(0xfb) + _0x2bc61e(0x130) + _0x2bc61e(0xd2) + _0x2bc61e(0x138) + _0x2bc61e(0x110) + _0x2bc61e(0xfb) + _0x2bc61e(0x141) + _0x2bc61e(0x135) + _0x2bc61e(0x149) + _0x2bc61e(0x100) + _0x2bc61e(0x147) + _0x2bc61e(0x123) + _0x2bc61e(0xff) + _0x2bc61e(0x112) + _0x2bc61e(0x111) + _0x2bc61e(0xde) + _0x2bc61e(0x13f) + _0x2bc61e(0x11a) + _0x2bc61e(0x116) + _0x2bc61e(0xf4) + _0x2bc61e(0x132) + _0x2bc61e(0x145), DashTicketsUser = ({
+        startDate: _0x1bc4e4,
+        endDate: _0x4ca673,
+        tenantId: _0x3819e3,
+        userId: _0x291d83,
+        userProfile: _0x59c53e,
+        isGroup: _0x509dc2
+    }) => __awaiter(void (-0xecc * 0x1 + 0x1 * 0xe1d + 0xaf), void (0xd73 * -0x2 + -0x297 * -0x1 + -0x31 * -0x7f), void (-0x1 * 0xc3 + 0x7ef + 0x4 * -0x1cb), function* () {
+        const _0x28fc5e = _0x2bc61e, _0x43b170 = {};
+        _0x43b170[_0x28fc5e(0xfd)] = function (_0x4d4339, _0x5dccce) {
+            return _0x4d4339 === _0x5dccce;
+        }, _0x43b170[_0x28fc5e(0x10e)] = _0x28fc5e(0x136), _0x43b170[_0x28fc5e(0x103)] = function (_0x1217a9, _0xcbd58b) {
+            return _0x1217a9 === _0xcbd58b;
+        }, _0x43b170[_0x28fc5e(0xf7)] = _0x28fc5e(0x125);
+        const _0x108d25 = _0x43b170, _0xa622d8 = {};
+        _0xa622d8[_0x28fc5e(0x120)] = _0x3819e3, _0xa622d8[_0x28fc5e(0x102)] = _0x1bc4e4, _0xa622d8[_0x28fc5e(0x14d)] = _0x4ca673, _0xa622d8[_0x28fc5e(0x140)] = _0x291d83, _0xa622d8[_0x28fc5e(0x14a)] = _0x509dc2;
+        const _0x245c77 = {};
+        _0x245c77[_0x28fc5e(0x12f) + 'ts'] = _0xa622d8, _0x245c77[_0x28fc5e(0x134)] = sequelize_1[_0x28fc5e(0x11f)][_0x28fc5e(0xfe)];
+        const _0x2ff6fb = yield indexZPRO_1[_0x28fc5e(0xe4)][_0x28fc5e(0xed)](_0x108d25[_0x28fc5e(0xfd)](_0x59c53e, _0x108d25[_0x28fc5e(0x10e)]) || _0x108d25[_0x28fc5e(0x103)](_0x59c53e, _0x108d25[_0x28fc5e(0xf7)]) ? queryAdmin : query, _0x245c77);
+        return _0x2ff6fb;
+    });
+function _0x1ae0() {
+    const _0x503859 = [
+        'default',
+        '1rSKGBq',
+        '\x0a\x20\x20\x20\x20label',
+        'abEuK',
+        'e::timesta',
+        'xseij',
+        '../../data',
+        'DESC;\x0a',
+        '__esModule',
+        'query',
+        '__importDe',
+        'stamp\x20\x0a\x20\x20\x20',
+        '\x20COALESCE(',
+        'VSLbM',
+        '5201420BcdXZp',
+        'VAL\x20\x271\x20day',
+        ')\x20a\x0a\x20\x20ORDE',
+        'oup\x22\x20=\x20:is',
+        '\x20\x20\x20AND\x20t.\x22',
+        'FvFER',
+        ',\x20\x0a\x20\x20\x20\x20ROU',
+        'LECT\x0a\x20\x20\x20\x20\x20',
+        '\x20<\x20:endDat',
+        'reatedAt\x22\x20',
+        ',\x20\x0a\x20\x20\x20\x20qtd',
+        'rVhzL',
+        'SELECT',
+        'up\x22\x20=\x20:isG',
+        'AL\x20\x271\x20day\x27',
+        'next',
+        'startDate',
+        'WzsBx',
+        '22358754LMDVyA',
+        '9102fmDrCN',
+        'defineProp',
+        '\x20)\x20a\x0a\x20\x20ORD',
+        'do\x27)\x20AS\x20la',
+        'D\x20(t.\x22isGr',
+        '9651798HJypye',
+        'userId\x0a\x20\x20\x20',
+        'antId\x0a\x20\x20\x20\x20',
+        'erty',
+        'sHKmy',
+        'fault',
+        '\x20\x20AND\x20t.\x22c',
+        'sGroup\x20IS\x20',
+        'roup\x20OR\x20:i',
+        'throw',
+        'isGroup\x20IS',
+        'Group\x20OR\x20:',
+        '\x20u.name\x0a\x20\x20',
+        'AS\x20percent',
+        '\x20FROM\x20\x22Tic',
+        't.\x22userId\x22',
+        '.\x22userId\x22,',
+        'ND(100.0\x20*',
+        '\x20GROUP\x20BY\x20',
+        '117cwGOhm',
+        '61892jQyfcd',
+        'QueryTypes',
+        'tenantId',
+        'R\x20()),\x202)\x20',
+        '\x20\x20LEFT\x20JOI',
+        '\x20(t.\x22isGro',
+        'M\x20(\x0a\x20\x20\x20\x20SE',
+        'super',
+        'Id\x22\x20=\x20:ten',
+        'M(qtd)\x20OVE',
+        '\x20t.\x22tenant',
+        'serId\x22\x20=\x20u',
+        'ZPRO',
+        'sequelize',
+        'createdAt\x22',
+        'ER\x20BY\x20qtd\x20',
+        'DQCjW',
+        'replacemen',
+        '>=\x20:startD',
+        '\x0a\x20\x20SELECT\x20',
+        'R\x20BY\x20qtd\x20D',
+        'value',
+        'type',
+        '::timestam',
+        'admin',
+        '\x20>=\x20:start',
+        'tamp\x20\x0a\x20\x20\x20\x20',
+        'HERE\x0a\x20\x20\x20\x20\x20',
+        'done',
+        'bel,\x0a\x20\x20\x20\x20\x20',
+        'N\x20\x22Users\x22\x20',
+        'FpgJv',
+        'u.name,\x20\x27N',
+        'GROUP\x20BY\x20t',
+        'userId',
+        '<\x20:endDate',
+        'OVEFW',
+        'ual\x20\x0a\x20\x20FRO',
+        'tkbxR',
+        'ESC;\x0a',
+        'AS\x20qtd\x0a\x20\x20\x20',
+        '\x0a\x20\x20\x20\x20\x20\x20AND',
+        ',\x20u.name\x0a\x20',
+        'p\x20+\x20INTERV',
+        'isGroup',
+        'serId\x22\x20=\x20:',
+        'tROOi',
+        'endDate',
+        '\x20\x20AND\x20t.\x22u',
+        'base/index',
+        '\x20COUNT(1)\x20',
+        'ate::times',
+        'apply',
+        'u\x20ON\x20(t.\x22u',
+        '__awaiter',
+        '12626472yxHgQt',
+        '5961225uKXkNs',
+        '.id)\x0a\x20\x20\x20\x20W',
+        '\x20(qtd\x20/\x20SU',
+        'rHKdb',
+        '\x27\x0a\x20\x20\x20\x20\x20\x20AN',
+        '\x20NULL)\x0a\x20\x20\x20',
+        'ão\x20informa',
+        'NULL)\x0a\x20\x20\x20\x20',
+        'kets\x22\x20t\x0a\x20\x20',
+        'then',
+        'tqdiA',
+        'Date::time',
+        'mp\x20+\x20INTER'
+    ];
+    _0x1ae0 = function () {
+        return _0x503859;
+    };
+    return _0x1ae0();
+}
+exports[_0x2bc61e(0xe4)] = DashTicketsUser;
